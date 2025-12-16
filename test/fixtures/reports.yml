@@ -1,0 +1,15 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  ngo_id: MyString
+  month: MyString
+  people_helped: 1
+  events_conducted: 1
+  funds_utilized: 9.99
+
+two:
+  ngo_id: MyString
+  month: MyString
+  people_helped: 1
+  events_conducted: 1
+  funds_utilized: 9.99

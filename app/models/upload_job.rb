@@ -1,0 +1,2 @@
+class UploadJob < ApplicationRecord
+end
